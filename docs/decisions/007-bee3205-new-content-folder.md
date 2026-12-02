@@ -1,0 +1,3 @@
+# 007 — New BEE 3205 course files live in sources/NEW-CONTENT
+Date: 2026-11-20 · Supersedes: none
+Joseph staged downloaded Analogue Electronics II files in `sources/NEW-CONTENT/`; when duplicates of three of them landed in the `sources/` root, he chose to keep his folder and remove the root copies, so every other file from the course page went there too. The two handouts already built into the knowledge base (BA, PA) stay at the `sources/` root. Files in NEW-CONTENT get no citation code in `SOURCES.md` until a topic file is built from them, so a code always means a file that has been read and verified.
