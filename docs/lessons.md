@@ -8,3 +8,4 @@
 2026-10-12 · A design "solved" in 0 s with no geometry → opening a design name that does not exist creates an empty one → assert the name is in `design_list` before opening it
 2026-10-12 · Monitor histories matched to the wrong module → `monitor.all_monitors` is not in file order and mirror-symmetric modules end at equal values → map `S<n>_MON<id>` files by the monitor ID in the saved .aedt
 2026-10-12 · AEDT gone in the morning, project left with a stale `.aedt.lock` → AEDT exited overnight while the project was open → delete the lock (it names the dead process ID) before reopening
+2026-11-20 · eLearning page fetch to a localhost receiver fails "Failed to fetch" → the browser pane blocks pages from reaching localhost → click an `<a download>` with `?forcedownload=1` and take the file from Downloads, where it lands as a GUID `.tmp` — match it by exact byte size and a `%PDF-` header

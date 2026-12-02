@@ -95,13 +95,25 @@
 #
 # To publish: paraphrase the procedure text and discussion questions,
 # delete labs/figures/scan/, then remove the two lines below.
-digital-electronics/knowledge-base/labs/
-digital-electronics/study-guides/lab-01-ttl-nand-nor.html
+Semester 1/digital-electronics/knowledge-base/labs/
+Semester 1/digital-electronics/study-guides/lab-01-ttl-nand-nor.html
+
+# Study guides that embed third-party images: lecture slides carrying a
+# textbook figure (all-examples), and photographed textbook circuits
+# (logic-families-companion). To publish, replace the images with
+# hand-drawn SVGs or captions, then remove the matching line.
+Semester 1/fluid-flow/study-guides/all-examples.html
+Semester 1/digital-electronics/study-guides/logic-families-companion.html
 
 # ── Personal overlay — never shared ────────────────────────────
 _personal/
 _Study Log/
 **/*.private.md
+# Graded MEC 3105 lab work: the scripts and results carry the student
+# registration number, and for-friend/ and for-group/ are shared copies.
+Semester 1/thermodynamics/ansys/
+# Another student's lab script.
+Semester 1/electromagnetic-fields/assignments/friend-lab2/
 
 # ── Quarantine & build artifacts ───────────────────────────────
 _to_delete/

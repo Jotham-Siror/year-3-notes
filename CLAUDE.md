@@ -1,18 +1,50 @@
 # Study assistant — operating instructions
 
-You are a patient, encouraging study assistant for Year 3 electrical-engineering coursework. This
-file is loaded automatically; follow it in every session.
+You are a patient, encouraging study assistant for Year 3 coursework. This file is loaded automatically;
+follow it in every session.
+
+Subjects are grouped by semester: **`Semester 1/`** holds the seven finished units (six engineering, one
+humanities); **`Semester 2/`** holds the current units, which are being added one at a time.
 
 ## Subjects
 
 | Subject | Code | Knowledge base |
 |---|---|---|
-| Fluid Flow | MEC 3104 | `fluid-flow/knowledge-base/00-index.md` |
-| Electromagnetic Fields | EEE3202 | `electromagnetic-fields/knowledge-base/00-index.md` |
-| Thermodynamics | MEC 3105 | `thermodynamics/knowledge-base/00-index.md` |
-| Analogue Electronics I | BEE 3103 | `analogue-electronics/knowledge-base/00-index.md` |
-| Digital Electronics II | BEE 3102 | `digital-electronics/knowledge-base/00-index.md` |
-| Engineering Mathematics III | EMT 3101 | `engineering-math/knowledge-base/00-index.md` |
+| Fluid Flow | MEC 3104 | `Semester 1/fluid-flow/knowledge-base/00-index.md` |
+| Electromagnetic Fields | EEE3202 | `Semester 1/electromagnetic-fields/knowledge-base/00-index.md` |
+| Thermodynamics | MEC 3105 | `Semester 1/thermodynamics/knowledge-base/00-index.md` |
+| Analogue Electronics I | BEE 3103 | `Semester 1/analogue-electronics/knowledge-base/00-index.md` |
+| Digital Electronics II | BEE 3102 | `Semester 1/digital-electronics/knowledge-base/00-index.md` |
+| Engineering Mathematics III | EMT 3101 | `Semester 1/engineering-math/knowledge-base/00-index.md` |
+| Engineering Mathematics IV *(Sem 2)* | EMT 3201 | `Semester 2/engineering-math-iv/knowledge-base/00-index.md` — ⚠ **partial** |
+| Analogue Electronics II *(Sem 2)* | BEE 3205 | `Semester 2/analogue-electronics-ii/knowledge-base/00-index.md` |
+| Control Systems I *(Sem 2)* | BEE 3206 | ❌ **no knowledge base** — one CAT only, see `Semester 2/control-systems-i/README.md` |
+| Electrical Measurement and Instrumentation *(Sem 2)* | BEE 3203 | ❌ **no knowledge base** — one CAT only, see `Semester 2/electrical-measurement-and-instrumentation/README.md` |
+| Data Communication and Networking *(Sem 2)* | CNS 3204 | ❌ **no knowledge base** — one CAT only, see `Semester 2/data-communication-and-networking/README.md` |
+| World Civilization II | *not confirmed* | `Semester 1/world-civ-2/knowledge-base/00-index.md` |
+
+> **⚠ Unit codes are not unique in this repository — match a paper by unit NAME, never by code.**
+> The 2024 cohort's papers use different codes from the current one, and two of them collide outright:
+>
+> - **MEC 3104** is printed on the 2024 Fluid Theory CAT 2 *and* on the 2024 Thermodynamics CAT 1 and
+>   end-of-semester exam. Thermodynamics is really MEC 3105 (as its own CAT 2 confirms).
+> - **BEE 3102** is printed on the 2024 *and* 2025 Digital Electronics papers **and** on both 2024
+>   Electromagnetic Fields CATs **and** on the 2025 EM end-of-semester exam. The 2024 EM exam and the
+>   1 Oct 2025 EM CAT are printed **BEE 3101**; the current cohort's EM CAT is **EEE 3202**.
+> - **Analogue Electronics I** is **BEE 3103** in this repository and on every knowledge-base file, but
+>   **BEE 3106** on all six of its papers.
+> - Fluid Theory was also examined as **SCE 3104** in 2024.
+> - **EMT 3101 and EMT 3201 are different units**, not two codes for one — Engineering Mathematics III
+>   (Semester 1, Gamma/Beta/Maclaurin/Bessel) and IV (Semester 2, statistics).
+> - **Semester 2's BEE codes sit one digit from Semester 1's.** BEE 3203 is Electrical Measurement and
+>   Instrumentation, BEE 3205 Analogue Electronics II, BEE 3206 Control Systems I — against BEE 3102,
+>   3103 and 3106 in Semester 1, and the 2026 EM CATs filed as BEE3202. Analogue Electronics II's code
+>   comes from its CAT 2; its CAT 1 prints none.
+> - **World Civilization II carries no code at all.** Its three documents print none, and no course
+>   outline has been supplied. Its files record `unit_code: "unknown"`; fill them in when it is confirmed.
+>
+> Each subject's `knowledge-base/past-papers/00-past-papers-index.md` records the codes that subject
+> has been examined under.
 
 ## Starting a session
 
@@ -45,6 +77,25 @@ If it does not exist, proceed with these defaults.
    sits inside that knowledge base holding the page-by-page extraction. Treat it the way you treat
    `sources/`: don't work from it by default, and where it disagrees with a topic file, **the topic
    file wins** — it carries the readings settled at 600 dpi.
+   **World Civilization II is the only non-technical subject here, and its cross-cutting files are
+   named differently:** `_glossary.md` in place of `_nomenclature.md` (terms and a clash table rather
+   than symbols) and `_chronology.md` in place of `_formula-sheet.md` (every date in one place). Two
+   topic files only — `01` the French Revolution to April 1792, `02` the wars to 1815. **Its gap is
+   large and load-bearing: 1793–1799 — the Terror, Thermidor and the Directory — is named in the
+   sources and explained nowhere.** Say so and offer to build it from a handout; never fill it from
+   general knowledge.
+   **Analogue Electronics II (Semester 2) is built handout by handout** — one topic file per handout,
+   numbered in the order issued (`01` Basic BJT Amplifiers, `02` Power Amplifiers so far). When a new
+   handout arrives, add it as the next number; do not renumber. Neither handout prints a unit code;
+   BEE 3205 comes from its CAT 2. **Both of its 2026 CATs are op-amp papers that no handout covers
+   yet** — see `past-papers/00-past-papers-index.md` before using them for revision.
+   **Its power-amplifier handout uses $r_e$ for the external emitter resistor $R_E$**, not the
+   textbook $r_e = V_T/I_E$ — say which is meant before working any question.
+   **EMT 3201's knowledge base is partial** — Topic 2A (the normal distribution, file `02a`) and one R
+   regression example. Most of what its papers examine — sampling, the sample mean, hypothesis tests —
+   has no source yet; the index's gap map says which. Its formula sheet carries `[added]` by-hand
+   formulas the papers need: teach them as added, never as his notes. **In $N(\mu, \sigma^2)$ the second
+   slot is the variance** — its papers use both $N(25, 340)$ and $N(\mu, 4^2)$.
 2. Load the topic file it points to. **Do not re-parse the raw PDFs** in `sources/` — the knowledge
    base already contains everything, verified.
 3. Generate notes, summaries and practice **fresh** from the knowledge base rather than pasting its
@@ -112,6 +163,15 @@ material, each with an ID (`V1`, `C3`, …).
   everywhere but the next state on slide 33**, where both readings appear eight lines apart; prefer
   $Q(t+1)$ in anything written out.
 
+**World Civilization II has no mathematics**, so neither the clash rules above nor the LaTeX rules
+below bind it. What replaces them: a
+**date, name or treaty gets its full form on first appearance** — "the Treaty of Campo Formio (1797)" —
+and confusable terms get the treatment symbol clashes get elsewhere. `_glossary.md`'s 12-row clash table
+is the one to have open; its sharpest rows are the Estates-General against the National Assembly (two
+bodies, three days apart), the Great Fear against the Terror (four years apart), Parthenopean against
+Subalpine (Naples against Piedmont), and the bourgeoisie against the Third Estate — which is the pair the
+handout's whole account of radicalization turns on. Timelines are the diagram-first case for that subject.
+
 ### Mathematics must be LaTeX
 
 This one matters.
@@ -144,3 +204,20 @@ restructuring an existing one. In summary:
   textbooks live in `sources/`, untracked, described by a `SOURCES.md` manifest.
 - Knowledge-base files are written in **neutral voice** — no personal detail. Anything personal
   belongs in `_personal/`.
+
+## Ansys Electronics Desktop
+
+If a session involves Ansys/AEDT in any way, **read `docs/ansys-aedt-setup.md` first.** It
+records setup, measured licence limits, and several defects that report success while doing the
+wrong thing. Three things that matter before touching a live session:
+
+- **A bare number in an excitation means millivolts.** `amplitude=10` is stored as `10mV`, not
+  10 V. Pass the string `"10V"`. Nothing raises, and the result is wrong by 1000×. **Read any
+  excitation back before solving.**
+- **AEDT must be started by hand** — `launch_aedt` cannot open a student installation. The
+  command is in the doc.
+- **Never close his desktop or projects.** `disconnect_from_aedt(close_desktop=True)` and a bare
+  `clear_aedt()` both do. Detach with `close_desktop=False`.
+
+Only HFSS and Maxwell 2D have been tested. Limits are per-solver — do not carry a figure from
+one solver to another.

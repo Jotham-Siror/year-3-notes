@@ -10,16 +10,20 @@ GitHub shows `.html` files as source code.
 
 | Subject | Code | Source material | Status |
 |---|---|---|---|
-| [Fluid Flow](fluid-flow/knowledge-base/00-index.md) | MEC 3104 | 561-slide lecture deck (Oct 2026 edition) | 11 topics, 103 flags, 5 past papers |
-| [Electromagnetic Fields](electromagnetic-fields/knowledge-base/00-index.md) | EEE3202 | Lecture handouts, issued progressively | 4 topic files from 5 handouts, 109 flags, 6 past papers, 1 lab |
-| [Thermodynamics](thermodynamics/knowledge-base/00-index.md) | MEC 3105 | 5 lecture documents (200 pp.) + assessed group activities | 7 topic files, 51 flags, 6 past papers, both group activities |
-| [Analogue Electronics I](analogue-electronics/knowledge-base/00-index.md) | BEE 3103 | Lecture notes (100 pp.) + 7 lesson documents (169 pp.) + 4 reference decks | 14 topic files, 388 flags, 3 tiers, 4 past papers |
-| [Digital Electronics II](digital-electronics/knowledge-base/00-index.md) | BEE 3102 | 6 chapter decks (348 slides) + excitation-table sheet | 10 topic files, 81 flags, 144 figures, 5 past papers |
-| [Engineering Mathematics III](engineering-math/knowledge-base/00-index.md) | EMT 3101 | 6 topic documents (66 pp.) — one typeset, five handwritten scans | 6 topic files, 24 flags, 5 papers — assignment, tutorial, CAT, two finals |
-| [World Civilization II](world-civ-2/knowledge-base/00-index.md) | *not confirmed* | Lecture handout (9 pp.) + 2 reference articles | 2 topic files, 32 flags, 4 cross-source discrepancies |
-| [Engineering Mathematics IV](engineering-math-iv/README.md) *(Sem 2)* | EMT 3201 | none supplied | ❌ **no knowledge base** — one transcribed paper only |
+| [Fluid Flow](Semester%201/fluid-flow/knowledge-base/00-index.md) | MEC 3104 | 561-slide lecture deck (Oct 2026 edition) | 11 topics, 103 flags, 5 past papers |
+| [Electromagnetic Fields](Semester%201/electromagnetic-fields/knowledge-base/00-index.md) | EEE3202 | Lecture handouts, issued progressively | 4 topic files from 5 handouts, 109 flags, 6 past papers, 1 lab |
+| [Thermodynamics](Semester%201/thermodynamics/knowledge-base/00-index.md) | MEC 3105 | 5 lecture documents (200 pp.) + assessed group activities | 7 topic files, 51 flags, 6 past papers, both group activities |
+| [Analogue Electronics I](Semester%201/analogue-electronics/knowledge-base/00-index.md) | BEE 3103 | Lecture notes (100 pp.) + 7 lesson documents (169 pp.) + 4 reference decks | 14 topic files, 388 flags, 3 tiers, 4 past papers |
+| [Digital Electronics II](Semester%201/digital-electronics/knowledge-base/00-index.md) | BEE 3102 | 6 chapter decks (348 slides) + excitation-table sheet | 10 topic files, 81 flags, 144 figures, 5 past papers |
+| [Engineering Mathematics III](Semester%201/engineering-math/knowledge-base/00-index.md) | EMT 3101 | 6 topic documents (66 pp.) — one typeset, five handwritten scans | 6 topic files, 24 flags, 5 papers — assignment, tutorial, CAT, two finals |
+| [World Civilization II](Semester%201/world-civ-2/knowledge-base/00-index.md) | *not confirmed* | Lecture handout (9 pp.) + 2 reference articles | 2 topic files, 32 flags, 4 cross-source discrepancies |
+| [Engineering Mathematics IV](Semester%202/engineering-math-iv/knowledge-base/00-index.md) *(Sem 2)* | EMT 3201 | 1 handout (11 pp., handwritten) + 1 R example + z- and t-tables | ⚠ partial — 2 topic files, 7 flags, 3 past papers |
+| [Analogue Electronics II](Semester%202/analogue-electronics-ii/knowledge-base/00-index.md) *(Sem 2)* | BEE 3205 | Lecture handouts, issued progressively (2 so far, 27 pp.) | 2 topic files, 17 flags, 2 past papers |
+| [Control Systems I](Semester%202/control-systems-i/README.md) *(Sem 2)* | BEE 3206 | none supplied | ❌ **no knowledge base** — one transcribed CAT only |
+| [Electrical Measurement and Instrumentation](Semester%202/electrical-measurement-and-instrumentation/README.md) *(Sem 2)* | BEE 3203 | none supplied | ❌ **no knowledge base** — one transcribed CAT only |
+| [Data Communication and Networking](Semester%202/data-communication-and-networking/README.md) *(Sem 2)* | CNS 3204 | none supplied | ❌ **no knowledge base** — one transcribed CAT only |
 
-**32 past papers are transcribed across the seven subjects that have them.** Match a paper to its subject
+**51 past papers, assignments and tutorials are transcribed across the eleven subjects that have them.** Match a paper to its subject
 by unit **name**, never by code — the codes collide between cohorts, and `CLAUDE.md` lists exactly how.
 
 **World Civilization II is the only non-technical subject here.** It has no symbols and no equations, so it
@@ -169,9 +173,13 @@ This repository is public, so four things are withheld on purpose. Please don't 
     ├── knowledge-base/          # 2 topic files + glossary, chronology, log
     ├── study-guides/            # question bank, quizzes, flashcards, comparison tables
     └── sources/SOURCES.md
-└── engineering-math-iv/         # no knowledge base — one transcribed paper
-    ├── README.md                # why the folder exists and what it is not
-    └── knowledge-base/past-papers/
+└── engineering-math-iv/         # partial — normal distribution, one R example
+    ├── knowledge-base/          # 2 topic files + tables, nomenclature, formulas, log
+    │   └── past-papers/         # the 2025 exam and two 2026 CATs
+    └── sources/SOURCES.md
+└── control-systems-i/                          # no knowledge base — one transcribed CAT
+└── electrical-measurement-and-instrumentation/ # no knowledge base — one transcribed CAT
+└── data-communication-and-networking/          # no knowledge base — one transcribed CAT
 ```
 
 ## Portable prompts
