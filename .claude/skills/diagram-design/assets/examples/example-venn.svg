@@ -1,0 +1,48 @@
+<!-- Layout reference. Re-skinned from diagram-design 2.6.192 assets/example-venn.html (commit 8a6398c, MIT, (c) 2025 Cathryn Lavery). Upstream canvas and type sizes; subject matter is not coursework. -->
+<svg width="1000" height="480" viewBox="0 0 1000 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="venn-title venn-desc">
+  <title id="venn-title">Good design · Desirable × Feasible × Viable</title>
+  <desc id="venn-desc">Venn diagram showing desirable, feasible, and viable product qualities intersecting at shippable.</desc>
+    <defs>
+      <!-- Chained clips isolate the all-three intersection: clip to Desirable, then to Feasible, then fill via the third circle. -->
+      <clipPath id="clip-desirable">
+        <circle cx="500" cy="180" r="140"/>
+      </clipPath>
+      <clipPath id="clip-feasible">
+        <circle cx="428" cy="320" r="140"/>
+      </clipPath>
+    </defs>
+
+    <rect width="100%" height="100%" fill="#ffffff"/>
+
+    <!-- Three set circles (stroke + very-low-opacity tint; tints compound in overlaps) -->
+    <!-- Desirable — top, ink -->
+    <circle cx="500" cy="180" r="140" fill="rgba(31,41,51,0.04)" stroke="#1f2933" stroke-width="1"/>
+    <!-- Feasible — bottom-left, muted -->
+    <circle cx="428" cy="320" r="140" fill="rgba(91,107,123,0.05)" stroke="#5b6b7b" stroke-width="1"/>
+    <!-- Viable — bottom-right, soft -->
+    <circle cx="572" cy="320" r="140" fill="rgba(100,116,139,0.05)" stroke="#64748b" stroke-width="1"/>
+
+    <!-- Focal: solid-ink triple intersection (dark fill for white text to read against) -->
+    <g clip-path="url(#clip-desirable)">
+      <g clip-path="url(#clip-feasible)">
+        <circle cx="572" cy="320" r="140" fill="#1f2933"/>
+      </g>
+    </g>
+
+    <!-- Set labels — positioned INSIDE each circle's non-overlapping lobe, so the diagram reads like a classic Venn -->
+    <!-- Desirable — top lobe (centered inside top of Desirable circle) -->
+    <text x="500" y="96" fill="#1f2933" font-size="14" font-weight="600" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">Desirable</text>
+    <text x="500" y="112" fill="#5b6b7b" font-size="9" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle" letter-spacing="0.14em">PEOPLE WANT IT</text>
+
+    <!-- Feasible — bottom-left lobe -->
+    <text x="340" y="386" fill="#1f2933" font-size="14" font-weight="600" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">Feasible</text>
+    <text x="340" y="402" fill="#5b6b7b" font-size="9" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle" letter-spacing="0.14em">WE CAN BUILD IT</text>
+
+    <!-- Viable — bottom-right lobe -->
+    <text x="660" y="386" fill="#1f2933" font-size="14" font-weight="600" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">Viable</text>
+    <text x="660" y="402" fill="#5b6b7b" font-size="9" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle" letter-spacing="0.14em">BUSINESS SUSTAINS</text>
+
+    <!-- Focal label: white text on the dark intersection -->
+    <text x="500" y="268" fill="#ffffff" font-size="14" font-weight="600" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">Shippable</text>
+    <text x="500" y="284" fill="rgba(255,255,255,0.75)" font-size="9" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle" letter-spacing="0.14em">THE SWEET SPOT</text>
+  </svg>

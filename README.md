@@ -132,6 +132,8 @@ This repository is public, so four things are withheld on purpose. Please don't 
 
 ```
 ├── CLAUDE.md                    # how to operate the knowledge bases
+├── .claude/skills/
+│   └── diagram-design/          # figure-drawing skill: 15 diagram types, house style, checkers
 ├── docs/
 │   ├── kb-format.md             # the format spec — read before adding a subject
 │   ├── tutoring-style-prompt.md # portable: paste into any tutoring session
@@ -203,6 +205,10 @@ the same terms.
 This covers **our** work: the transcription, organisation, error analysis and study guides. It does
 not and cannot cover the underlying lecture content, which remains the lecturers' and the
 university's.
+
+One folder is the exception: `.claude/skills/diagram-design/` contains material adapted from
+[diagram-design](https://github.com/cathrynlavery/diagram-design) by Cathryn Lavery, which stays
+under its own MIT licence. Its `NOTICE.md` lists exactly what was borrowed.
 
 ---
 
